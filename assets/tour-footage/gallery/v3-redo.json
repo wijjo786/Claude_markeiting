@@ -1,0 +1,41 @@
+[
+ {
+  "name": "395-wedding-venue-dusk",
+  "model": "Wv5fNq1awpR",
+  "goto": "start",
+  "steps": [
+   [
+    "glide",
+    96
+   ]
+  ],
+  "pre": [
+   [
+    900,
+    0
+   ]
+  ]
+ },
+ {
+  "name": "329-cabanas-kernayel-2d",
+  "model": "Laj65gZmTDv",
+  "goto": "start",
+  "steps": [
+   [
+    "glide",
+    96
+   ]
+  ],
+  "pre_keys": [
+   "ArrowUp",
+   "ArrowUp",
+   "ArrowUp"
+  ],
+  "pre": [
+   [
+    900,
+    0
+   ]
+  ]
+ }
+]

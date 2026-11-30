@@ -1,0 +1,10 @@
+[
+ {"name":"t01-facade-glide","model":"aYK36WNkm8p","goto":"start","steps":[["glide",96]]},
+ {"name":"t02-entrance-glide","model":"aYK36WNkm8p","goto":"start","pre_keys":["ArrowUp","ArrowUp"],"steps":[["glide",96]]},
+ {"name":"t03-lounge-glide","model":"aYK36WNkm8p","goto":["fp",480,1240],"steps":[["glide",96]]},
+ {"name":"t04-bar-glide","model":"aYK36WNkm8p","goto":["fp",480,1240],"pre":[[-420,0],[-420,0]],"steps":[["glide",96]]},
+ {"name":"t05-booths-glide","model":"aYK36WNkm8p","goto":["fp",260,1180],"steps":[["glide",96]]},
+ {"name":"t06-tables-glide","model":"aYK36WNkm8p","goto":["fp",300,1500],"steps":[["glide",96]]},
+ {"name":"t07-lounge-wide-glide","model":"aYK36WNkm8p","goto":["fp",480,1240],"pre":[[520,0]],"steps":[["glide",96]]},
+ {"name":"t08-vip-glide","model":"aYK36WNkm8p","goto":["fp",360,1000],"steps":[["glide",96]]}
+]

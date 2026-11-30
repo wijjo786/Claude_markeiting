@@ -1,0 +1,22 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+
+# Local / OS junk
+__pycache__/
+*.pyc
+~$*
+Thumbs.db
+desktop.ini
+.claude/settings.local.json
+
+# Intermediate frames and raw captures (regenerable, not needed)
+assets/tour-footage/**/_raw*/
+assets/tour-footage/**/raw-*/
+assets/tour-footage/**/_test/
+assets/tour-footage/**/_check*/
+assets/tour-footage/**/_final*/
+outputs/video/_work/**/frames/
+outputs/video/_work/**/full/
+outputs/video/_work/**/src/

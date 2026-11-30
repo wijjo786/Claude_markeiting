@@ -1,0 +1,10 @@
+{
+  "_note": "Instagram only for now (Facebook, LinkedIn and TikTok are not connected in Blotato yet). Only posts in posts/approved/ are scheduled. Times are ISO 8601, Pacific (-08:00).",
+  "posts": [
+    {"post_id": "P006", "media": ["P006-v2.mp4"], "platforms": ["instagram"], "scheduled_time": "2026-11-30T09:00:00-08:00"},
+    {"post_id": "P007", "media": ["P007-1.jpg", "P007-2.jpg", "P007-3.jpg", "P007-4.jpg"], "platforms": ["instagram"], "scheduled_time": "2026-12-01T09:00:00-08:00"},
+    {"post_id": "P008", "media": ["P008.jpg"], "platforms": ["instagram"], "scheduled_time": "2026-12-02T09:00:00-08:00"},
+    {"post_id": "P009", "media": ["P009-1.jpg", "P009-2.jpg", "P009-3.jpg", "P009-4.jpg", "P009-5.jpg"], "platforms": ["instagram"], "scheduled_time": "2026-12-03T09:00:00-08:00"},
+    {"post_id": "P010", "media": ["P010.jpg"], "platforms": ["instagram"], "scheduled_time": "2026-12-04T09:00:00-08:00"}
+  ]
+}

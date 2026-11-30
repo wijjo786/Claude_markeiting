@@ -1,0 +1,134 @@
+[
+ {
+  "name": "002-kaido-miami",
+  "model": "3gSxqJWRfG3",
+  "goto": "start",
+  "steps": [
+   [
+    "glide",
+    96
+   ]
+  ]
+ },
+ {
+  "name": "019-villa-mahita",
+  "model": "LwknTcA3yEW",
+  "goto": "start",
+  "steps": [
+   [
+    "glide",
+    96
+   ]
+  ]
+ },
+ {
+  "name": "128-westview-terrace-4",
+  "model": "6T8WWEJcGFs",
+  "goto": "start",
+  "steps": [
+   [
+    "glide",
+    96
+   ]
+  ]
+ },
+ {
+  "name": "133-tienda-dos-personas",
+  "model": "5vZofetaeZv",
+  "goto": "start",
+  "steps": [
+   [
+    "glide",
+    96
+   ]
+  ]
+ },
+ {
+  "name": "329-cabanas-kernayel-2d",
+  "model": "Laj65gZmTDv",
+  "goto": "start",
+  "steps": [
+   [
+    "glide",
+    96
+   ]
+  ]
+ },
+ {
+  "name": "395-wedding-venue-dusk",
+  "model": "Wv5fNq1awpR",
+  "goto": "start",
+  "steps": [
+   [
+    "glide",
+    96
+   ]
+  ]
+ },
+ {
+  "name": "407-1621-swift-street",
+  "model": "WAAiidMsGY2",
+  "goto": "start",
+  "steps": [
+   [
+    "glide",
+    96
+   ]
+  ]
+ },
+ {
+  "name": "412-nenes-restaurant-bar",
+  "model": "C1nMnmifpj8",
+  "goto": "start",
+  "steps": [
+   [
+    "glide",
+    96
+   ]
+  ]
+ },
+ {
+  "name": "429-skyline-gymnastics",
+  "model": "AZRe77Yp5Za",
+  "goto": "start",
+  "steps": [
+   [
+    "glide",
+    96
+   ]
+  ]
+ },
+ {
+  "name": "432-gym-showcase",
+  "model": "beD5nfQSw9Z",
+  "goto": "start",
+  "steps": [
+   [
+    "glide",
+    96
+   ]
+  ]
+ },
+ {
+  "name": "470-sonnenhof-hotel-lobby",
+  "model": "eFRTosPYLJq",
+  "goto": "start",
+  "steps": [
+   [
+    "glide",
+    96
+   ]
+  ]
+ },
+ {
+  "name": "509-deutzerhof",
+  "model": "Za2F3EJCYkq",
+  "goto": "start",
+  "steps": [
+   [
+    "glide",
+    96
+   ]
+  ]
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "name": "t01-facade-glide",
+  "model": "aYK36WNkm8p",
+  "goto": "start",
+  "steps": [
+   [
+    "hold",
+    3
+   ],
+   [
+    "glide",
+    96
+   ]
+  ]
+ },
+ {
+  "name": "t03-lounge-glide",
+  "model": "aYK36WNkm8p",
+  "goto": [
+   "fp",
+   480,
+   1240
+  ],
+  "steps": [
+   [
+    "hold",
+    3
+   ],
+   [
+    "glide",
+    96
+   ]
+  ]
+ },
+ {
+  "name": "t05-booths-glide",
+  "model": "aYK36WNkm8p",
+  "goto": [
+   "fp",
+   260,
+   1180
+  ],
+  "steps": [
+   [
+    "hold",
+    3
+   ],
+   [
+    "glide",
+    96
+   ]
+  ]
+ },
+ {
+  "name": "t08-vip-glide",
+  "model": "aYK36WNkm8p",
+  "goto": [
+   "fp",
+   360,
+   1000
+  ],
+  "steps": [
+   [
+    "hold",
+    3
+   ],
+   [
+    "glide",
+    96
+   ]
+  ]
+ }
+]
